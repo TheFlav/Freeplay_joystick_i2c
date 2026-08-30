@@ -18,6 +18,7 @@ In "Raspberry Pi Imager"
 		- Check the "Set locale settings" box and choose your Time Zone and Keyboard Layout
 		- Check "Set username and password" and use "pi" as the username (without quotes) and the password you prefer.  ("raspberry" is the default password for RetroPie)
 		- Uncheck "Eject media when finished"
+		- Be aware that Raspberry Pi devices only accept 2.4G WiFi 
 	- RECOMMENDED/OPTIONAL
 		- Check "Set hostname" and make a hostname that you prefer (if you don't want the default of "retropie")
 		- Check the "Enable SSH" box and choose "Use password authentication" (unless you prefer to do some key auth)
